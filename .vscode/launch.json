@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "lldb",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:SwiftTut}",
+            "name": "Debug SwiftTut",
+            "program": "${workspaceFolder:SwiftTut}/.build/debug/SwiftTut",
+            "preLaunchTask": "swift: Build Debug SwiftTut"
+        },
+        {
+            "type": "lldb",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:SwiftTut}",
+            "name": "Release SwiftTut",
+            "program": "${workspaceFolder:SwiftTut}/.build/release/SwiftTut",
+            "preLaunchTask": "swift: Build Release SwiftTut"
+        }
+    ]
+}
